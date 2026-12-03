@@ -323,6 +323,26 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "25G", price: 150.0, halloweenPromo: true },
           ],
         }, */
+         {
+          id: "Runtz 🍬",
+          name: "Runtz 🍬",
+          farm: "Nice'Selection 🧞",
+          promoEligible: true,
+         // customerFavorite: true,
+          type: "Filtred 🍁",
+          selectionType: "Filtred 🍁",
+          featured: true,
+          image: "ProductRTZ.png",
+          video: "VideoRTZ.mov",
+          description:
+          "🇪🇸 Runtz 🍬 🇪🇸\n\nUne sélection Filtred au profil sucré et fruité, avec une texture agréable et une odeur marquée. Idéal pour ceux qui aiment les notes gourmandes et les profils aromatiques intenses.\n\n🍬 Arômes sucrés et fruités\n✨ Texture propre et régulière\n💛 Une sélection douce avec une belle présence aromatique.",
+           tarifs: [
+            { weight: "5G", price: 60.0 },
+            { weight: "50G", price: 350.0 },
+            { weight: "100G", price: 600.0 },
+            { weight: "25G", price: 180.0 , halloweenPromo: true},
+          ],
+        },
         {
           id: "Peche OZ",
           flag: "🇪🇸",
@@ -837,6 +857,26 @@ document.addEventListener("DOMContentLoaded", function () {
       quality: "🌿 Fleurs",
       image: "CategWeed.png",
       products: [
+        {
+          id: "Dream blue haze",
+          flag: "🇺🇸",
+          name: "Dream blue haze 🌌",
+          farm: "Nice'Selection 🧞",
+          promoEligible: true,
+                    type: "🌿 Weed 🌿",
+          selectionType: "🌴 CALI 🌴",
+          featured: true,
+          image: "ProductDBH.png",
+          video: "VideoDBH.mov",
+          description:
+               "🇺🇸 DREAM BLUE HAZE 🌌 🇺🇸\n\nUne sélection Cali signée Nice'Selection 🧞, au profil aromatique fruité et légèrement épicé. Dream Blue Haze évoque un univers gourmand et coloré, mêlant des notes de fruits rouges, de baies sauvages et une touche subtile d'épices.\n\n👃 Profil aromatique :\n🍓 Notes de fraise et de fruits rouges\n🫐 Nuances de myrtille et de baies sauvages\n🌶 Légère touche épicée\n🍦 Fond doux et crémeux\n\n🌴 Gamme CALI 🇺🇸\n💎 Sélection Nice'Selection 🧞\n🎁 OFFRE SPÉCIALE : 30G à 200€ !\n\n🏆 Une identité gourmande et moderne pour les amateurs de profils fruités et légèrement épicés.",
+          tarifs: [
+            { weight: "6G", price: 50.0 },
+            { weight: "50G", price: 350.0 },
+            { weight: "100G", price: 600.0 },
+            { weight: "30G", price: 200.0, halloweenPromo: true },
+          ],
+        },
         {
           id: "Pink runtz",
           flag: "🇺🇸",
