@@ -858,26 +858,6 @@ document.addEventListener("DOMContentLoaded", function () {
       image: "CategWeed.png",
       products: [
         {
-          id: "Dream blue haze",
-          flag: "🇺🇸",
-          name: "Dream blue haze 🌌",
-          farm: "Nice'Selection 🧞",
-          promoEligible: true,
-                    type: "🌿 Weed 🌿",
-          selectionType: "🌴 CALI 🌴",
-          featured: true,
-          image: "ProductDBH.png",
-          video: "VideoDBH.mov",
-          description:
-               "🇺🇸 DREAM BLUE HAZE 🌌 🇺🇸\n\nUne sélection Cali signée Nice'Selection 🧞, au profil aromatique fruité et légèrement épicé. Dream Blue Haze évoque un univers gourmand et coloré, mêlant des notes de fruits rouges, de baies sauvages et une touche subtile d'épices.\n\n👃 Profil aromatique :\n🍓 Notes de fraise et de fruits rouges\n🫐 Nuances de myrtille et de baies sauvages\n🌶 Légère touche épicée\n🍦 Fond doux et crémeux\n\n🌴 Gamme CALI 🇺🇸\n💎 Sélection Nice'Selection 🧞\n🎁 OFFRE SPÉCIALE : 30G à 200€ !\n\n🏆 Une identité gourmande et moderne pour les amateurs de profils fruités et légèrement épicés.",
-          tarifs: [
-            { weight: "6G", price: 50.0 },
-            { weight: "50G", price: 350.0 },
-            { weight: "100G", price: 600.0 },
-            { weight: "30G", price: 200.0, halloweenPromo: true },
-          ],
-        },
-        {
           id: "Pink runtz",
           flag: "🇺🇸",
           name: "Pink runtz 🌺",
@@ -964,6 +944,26 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "4,5G", price: 50.0 },
           ],
         }, */
+        {
+          id: "Dream blue haze",
+          flag: "🇳🇱",
+          name: "Dream blue haze 🌌",
+          farm: "Nice'Selection 🧞",
+          promoEligible: true,
+          type: "🌿 Weed 🌿",
+          selectionType: "🌿 Weed 🌿",
+          featured: true,
+          image: "ProductDBH.png",
+          video: "VideoDBH.mov",
+          description:
+               "🇳🇱 Dream Blue Haze 🌌 🇳🇱\n\nUne fleur au profil classique, avec une belle structure et une odeur qui ressort dès l’ouverture. Texture propre, rendu premium et goût travaillé.\n\n💎 Sélection idéale pour ceux qui aiment les produits bien finis, parfumés et efficaces en bouche.\n🔥 Une valeur sûre pour les amateurs de qualité.",
+          tarifs: [
+            { weight: "6G", price: 50.0 },
+            { weight: "50G", price: 350.0 },
+            { weight: "100G", price: 600.0 },
+            { weight: "30G", price: 200.0, halloweenPromo: true },
+          ],
+        },
          {
           id: "Amnesia hollandaise 🇳🇱",
           flag: "🇳🇱",
@@ -1538,8 +1538,8 @@ const roulettePrizeLabel = "🎁 Packet Philip Moris Offert"; // Lot affiché si
   function buildSeasonalPromoLine(product) {
     const offer = getSeasonalOffer(product);
     if (!offer) return "";
-    return `<div class="noel-special-line" aria-label="Prix spécial ${offer.weight} ${offer.price} euros">
-       <span class="noel-special-label">✱ PRIX SPÉCIAL</span>
+    return `<div class="noel-special-line" aria-label="Promo Noel ${offer.weight} ${offer.price} euros">
+       <span class="noel-special-label">✱ PROMO NOEL</span>
        <span class="noel-special-weight">${offer.weight}</span>
        <strong>${offer.price.toFixed(2)} €</strong>
     </div>`;
