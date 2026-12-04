@@ -946,7 +946,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }, */
         {
           id: "Dream blue haze",
-          flag: "🇳🇱",
+          flag: "🇪🇸",
           name: "Dream blue haze 🌌",
           farm: "Nice'Selection 🧞",
           promoEligible: true,
@@ -956,7 +956,7 @@ document.addEventListener("DOMContentLoaded", function () {
           image: "ProductDBH.png",
           video: "VideoDBH.mov",
           description:
-               "🇳🇱 Dream Blue Haze 🌌 🇳🇱\n\nUne fleur au profil classique, avec une belle structure et une odeur qui ressort dès l’ouverture. Texture propre, rendu premium et goût travaillé.\n\n💎 Sélection idéale pour ceux qui aiment les produits bien finis, parfumés et efficaces en bouche.\n🔥 Une valeur sûre pour les amateurs de qualité.",
+               "🇪🇸Dream Blue Haze 🌌 🇪🇸\n\nUne fleur au profil classique, avec une belle structure et une odeur qui ressort dès l’ouverture. Texture propre, rendu premium et goût travaillé.\n\n💎 Sélection idéale pour ceux qui aiment les produits bien finis, parfumés et efficaces en bouche.\n🔥 Une valeur sûre pour les amateurs de qualité.",
           tarifs: [
             { weight: "6G", price: 50.0 },
             { weight: "50G", price: 350.0 },
@@ -1062,6 +1062,11 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "3c", price: 160.0 },
             { weight: "5c", price: 250.0 },
             { weight: "11c", price: 500.0 },
+
+            { weight: "11c", price: 450.0, halloweenPromo: true },
+
+
+          
           ],
         },
       ], // Les produits s'insèrent directement ici
