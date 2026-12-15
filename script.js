@@ -228,6 +228,27 @@ document.addEventListener("DOMContentLoaded", function () {
       image: "CategHash.png",
       products: [
          {
+          id: "Mousstique 🦟",
+          flag: "🇪🇸",
+          name: "Mousstique 🦟",
+          farm: "Nice'Selection 🧞",
+          promoEligible: true,
+          type: "🧽 Jaune Mousseux 🧽",
+          selectionType: "🧽 Jaune Mousseux 🧽",
+          featured: true,
+          image: "ProductMST.png",
+          video: "VideoMST.mp4",
+          description:
+           " 🇪🇸 MOUSSTIQUE 🦟 🇪🇸\n\nUne sélection Jaune Mousseux au nom original et à l'identité aromatique marquée. Inspirée par les notes sucrées et fruitées, Mousstique offre une expérience olfactive unique et gourmande.\n\n🦟 Notes sucrées et fruitées\n🍯 Profil aromatique gourmand\n✨ Univers doux et réconfortant\n🧽 Catégorie Jaune Mousseux\n\n🏆 Nice'Selection 🧞 — Une identité originale pour les amateurs de profils aromatiques distinctifs.",
+          tarifs: [
+            { weight: "1OG", price: 50.0 },
+            { weight: "50G", price: 200.0 },
+            { weight: "100G", oldPrice: 350.0, price: 320.0 },
+            { weight: "200G", oldPrice: 650.0, price: 600.0 },
+            { weight: "300G", price: 850.0 },
+          ],
+        },
+         {
           id: "French Toast 🍞",
           flag: "🇪🇸",
           name: "French Toast 🍞",
@@ -343,7 +364,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "25G", price: 180.0 , halloweenPromo: true},
           ],
         },
-        {
+     /*    {
           id: "Peche OZ",
           flag: "🇪🇸",
           name: "Peche OZ 🍑",
@@ -362,7 +383,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "50G", price: 350.0 },
             { weight: "100G", price: 600.0 },
           ],
-        },
+        }, */
          /* {
           id: "Yellow melon",
           flag: "🇪🇸",
@@ -641,6 +662,25 @@ document.addEventListener("DOMContentLoaded", function () {
           ],
         },
  */
+ {
+          id: "💥 Cherry X 24K 🍓",
+          flag: "🇺🇸",
+          name: "💥 Cherry X 24K 🍓",
+          farm: "Nice'Selection 🧞",
+          promoEligible: true,
+          type: "🪬 Double Static 🪬",
+          selectionType: "🪬 Double Static 🪬",
+          featured: true,
+          image: "ProductC24.png",
+          video: "VideoC24.mp4",
+          description:
+            "🇺🇸 CHERRY X 24K 🍓 🇺🇸 \n Double static plaquette de 25g \n\nUne référence de Nice'Selection 🧞, au nom qui évoque un mélange fruité et sucré. Cherry X 24K offre une expérience aromatique originale, où les notes de cerise se mêlent à des nuances plus profondes et intenses.\n\n🍒 Inspiration cerise mûre et sucrée\n🍬 Nuances gourmandes et légèrement acidulées\n🌸 Évocation de notes florales délicates\n🌲 Fond terreux et boisé typique des profils Static\n🍯 Une identité douce et chaleureuse\n\n🪬 Gamme Double Static 🇺🇸\n💎 Sélection Nice'Selection 🧞\n❤️ Préféré des clients\n\n👑 CHERRY X 24K — Une identité gourmande où l'esprit fruité rencontre le caractère classique du Static.",
+          tarifs: [
+            { weight: "5G", oldPrice: 120.0, price: 110.0 },
+            { weight: "10G", oldPrice: 220.0, price: 200.0 },
+            { weight: "25G", oldPrice: 550.0, price: 450.0 },
+          ],
+        },
         {
           id: "Candy kush 🍭 ",
           name: "Candy kush 🍭",
@@ -661,7 +701,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "20G", price: 350.0 },
           ],
         },
-          {
+         /*  {
           id: "🫒 Cherry 🍒 ",
           name: "🫒 Cherry 🍒",
           farm: "Nice'Selection 🧞",
@@ -696,7 +736,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "10G", oldPrice: 200.0, price: 180.0 },
             { weight: "20G", oldPrice: 380.0, price: 320.0 },
           ],
-        },
+        }, */
          /* {
           id: "Grappe Gas 🍇 ",
           name: "Grappe Gas 🍇",
@@ -964,7 +1004,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "30G", price: 200.0, halloweenPromo: true },
           ],
         },
-         {
+        /*  {
           id: "Amnesia hollandaise 🇳🇱",
           flag: "🇳🇱",
           name: "Amnesia hollandaise 🇳🇱",
@@ -984,7 +1024,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "50G", price: 350.0 },
             { weight: "100G", price: 600.0 },
           ],
-        },
+        }, */
        /*  {
           id: "Gold Dream Runtz🇺🇸🇹🇭",
           flag: "🇺🇸",
