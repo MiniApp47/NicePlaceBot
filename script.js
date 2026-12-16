@@ -248,7 +248,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "300G", price: 850.0 },
           ],
         },
-         {
+        /*  {
           id: "French Toast 🍞",
           flag: "🇪🇸",
           name: "French Toast 🍞",
@@ -266,7 +266,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "50G", price: 200.0 },
             { weight: "100G", price: 350.0 },
           ],
-        },
+        }, */
         /* {
           id: "Moula",
           flag: "🇪🇸",
@@ -523,7 +523,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "10G", price: 180.0 },
           ],
         }, */
-         {
+        /*  {
           id: "Black Widow♥",
           flag: "🇺🇸",
           name: "Black Widow ♠️",
@@ -578,7 +578,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "10G", price: 200.0 },
             { weight: "25G", price: 360.0 },
           ],
-        },
+        }, */
          {
           id: "Bolinaz",
           flag: "🇺🇸",
