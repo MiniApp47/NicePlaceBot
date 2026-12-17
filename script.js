@@ -246,6 +246,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "100G", oldPrice: 350.0, price: 320.0 },
             { weight: "200G", oldPrice: 650.0, price: 600.0 },
             { weight: "300G", price: 850.0 },
+            { weight: "30G", price: 130.0, halloweenPromo: true },
           ],
         },
         /*  {
@@ -664,7 +665,7 @@ document.addEventListener("DOMContentLoaded", function () {
  */
  {
           id: "💥 Cherry X 24K 🍓",
-          flag: "🇺🇸",
+          flag: "🇲🇦",
           name: "💥 Cherry X 24K 🍓",
           farm: "Nice'Selection 🧞",
           promoEligible: true,
